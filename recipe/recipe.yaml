@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.8.1"
+  version: "1.9.0"
 
 recipe:
   name: backports.zstd-split
@@ -10,10 +10,10 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/b/backports.zstd/backports_zstd-${{ version }}.tar.gz
-  sha256: c8929bf0ce07c020bc330442fae266c8ef112cae269f85457e8cf857cab57200
+  sha256: 18d072683dbfb748642acb90a42a115d67486892828ef39601d1ccd35e7bbe66
 
 build:
-  number: 1
+  number: 0
   # no builds needed on platforms which only ship python 3.14+
   skip: match(python_min, ">=3.14")
 
